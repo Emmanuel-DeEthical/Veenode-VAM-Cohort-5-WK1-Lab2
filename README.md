@@ -8,7 +8,10 @@
 ## Overview
 Offline evidence lab for **Arete Learning Centre** (fictional scenario). An admissions assistant receives an urgent sign-in lure; the task is to separate threat, weakness, and impact, parse the destination hostname right-to-left, score risk, and pick a safe response without opening the link.
 
-
+## Files
+- [`worksheet.md`](./worksheet.md) — Full analyst notes and evidence mapping.
+- [`proof-80-80.png`](./proof-80-80.png) — Week 1 Lab 2 result (80/80 Gold Medal).
+- 
 ## Proof of Completion
 ![Week 1 Lab 2 Result — 80/80 Gold Medal](./proof-80-80.png)
 
